@@ -1,0 +1,250 @@
+{
+  "name": "Cybersecurity B.Sc.",
+  "target_duration_years": 3,
+  "target_gpa": 2.0,
+  "semester": [
+    {
+      "number": 1,
+      "name": "WiSe 2024/25",
+      "module": [
+        {
+          "name": "Mathematik I",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 2.3
+          }
+        },
+        {
+          "name": "Grundlagen der Informatik",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 1.7
+          }
+        },
+        {
+          "name": "Einführung in die Cybersecurity",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "portfolio",
+            "grade": 1.3
+          }
+        },
+        {
+          "name": "Netzwerktechnik Grundlagen",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 2.0
+          }
+        },
+        {
+          "name": "Programmierung I (Python)",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "hausarbeit",
+            "grade": 1.7
+          }
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "name": "SoSe 2025",
+      "module": [
+        {
+          "name": "Mathematik II",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 2.7
+          }
+        },
+        {
+          "name": "Betriebssysteme",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 2.0
+          }
+        },
+        {
+          "name": "IT-Sicherheit Grundlagen",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 1.7
+          }
+        },
+        {
+          "name": "Datenbanken",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "hausarbeit",
+            "grade": 2.3
+          }
+        },
+        {
+          "name": "Programmierung II (OOP)",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "portfolio",
+            "grade": 1.3
+          }
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "name": "WiSe 2025/26",
+      "module": [
+        {
+          "name": "Netzwerksicherheit",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 2.3
+          }
+        },
+        {
+          "name": "OOP mit Python (Portfolio)",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "hausarbeit",
+            "grade": 2.0
+          }
+        },
+        {
+          "name": "Kryptographie",
+          "ects": 5,
+          "status": "bestanden",
+          "pruefungsleistung": {
+            "type": "klausur",
+            "grade": 1.5
+          }
+        },
+        {
+          "name": "Web Security",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Forensik & Incident Response",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "name": "SoSe 2026",
+      "module": [
+        {
+          "name": "Penetration Testing",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Cloud Security",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Malware Analyse",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Rechtliche Aspekte der IT-Sicherheit",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Projekt: Security Audit",
+          "ects": 10,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "name": "WiSe 2026/27",
+      "module": [
+        {
+          "name": "Advanced Threat Intelligence",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Security Operations Center",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Wahlpflichtmodul I",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Wahlpflichtmodul II",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Seminar: Aktuelle Themen",
+          "ects": 5,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "name": "SoSe 2027",
+      "module": [
+        {
+          "name": "Bachelor-Thesis",
+          "ects": 12,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Kolloquium",
+          "ects": 3,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        },
+        {
+          "name": "Praktikum",
+          "ects": 10,
+          "status": "ausstehend",
+          "pruefungsleistung": null
+        }
+      ]
+    }
+  ]
+}
